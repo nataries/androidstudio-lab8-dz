@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Music_Albums</string>
+    <string name="album1">BRATLAND</string>
+    <string name="album2">Love Yourself</string>
+    <string name="album3">Сам и...</string>
+    <string name="album4">JANAVI</string>
+    <string name="album5">12</string>
+    <string name="album6">Get Down</string>
+    <string name="album7">Good Girl Gone Bad: Reloaded</string>
+    <string name="album8">Объединение</string>
+    <string name="album9">Black Star</string>
+    <string name="album10">Дома</string>
+
+    <string name="album1_description">BRATLAND — четвёртый полноформатный альбом хедлайнера «пацанского» рэпа в СНГ, представляющий собой сборник из 16 совместных композиций.</string>
+    <string name="album2_description">Love Yourself — это переработанный альбом третьего полноценного альбома, исполненный южнокорейской бой-группой BTS.</string>
+    <string name="album3_description">«Сам и…» — третий студийный альбом российского рэп-исполнителя Guf. Рэпер включил в свою пластинку 23 песни, включая один скит с двухлетним сыном Сами.</string>
+    <string name="album4_description">Молодые исполнители, работающие на стыке поп-музыки и хип-хопа - HammAli и Navai выпустили дебютный альбом в 2018 году!</string>
+    <string name="album5_description">Сольный альбом Macan "12" — это короткие жизненные инсайты про любовь, дружбу, предательство, веру и честь без лишних прикрас. Это личные истории, поделенные на собственный опыт, из которого каждый вынесет свои выводы</string>
+    <string name="album6_description">Альбом, вышедший в 2008 году, состоит из 16 музыкальных композиций, самой популярной стала "Get Down".</string>
+    <string name="album7_description">Третий студийный альбом певицы Рианны, вышедший 30 мая 2007 года.</string>
+    <string name="album8_description">«Объединение» — второй студийный альбом российской певицы Нюши, выпущенный 22 апреля 2014 года. Самыми популярными песнями из альбома стали "Цунами", "Только", "Воспоминание".</string>
+    <string name="album9_description">Black Star — дебютный альбом российского рэпера Тимати, выпущенный в 2006 году. Альбом записан в стилt хип-хоп.</string>
+    <string name="album10_description">Второй студийный альбом рэп-исполнителя Guf, выпущенный 3 декабря 2009 года. В альбоме отражаются темы восприятия города, эмоциональных переживаний, размышлений о жизни и любви.</string>
+</resources>
